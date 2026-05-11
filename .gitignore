@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Common ignores
+.env
+.env.local
+.env.*.local
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+dist/
+build/
+.next/
+venv/
+*.sqlite
+*.db
+.idea/
+.vscode/
+coverage/
+*.secret
+secrets.*
+config.local.*
